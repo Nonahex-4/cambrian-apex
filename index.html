@@ -160,12 +160,12 @@ const s=Math.sqrt(p.mass);for(const c of cr){if(!vis(c.x,c.y,0,200))continue;con
 for(let i=0;i<14;i++){const w=(6+9*Math.sin(Math.PI*(i+1.5)/16))*s;shadow(p.seg[i].x,p.seg[i].y,p.zs[i],w+10*s,w+10*s)}
 const it=[],K=y=>wr(y-cam.y,WH),m=160*U;
 for(const r of rocks)if(vis(r.x,r.y,0,r.w*U*2))it.push({k:K(r.y),f:()=>dRock(r)});for(const q of spon)if(vis(q.x,q.y,0,m))it.push({k:K(q.y),f:()=>dSpon(q)});for(const q of weeds)if(vis(q.x,q.y,0,m))it.push({k:K(q.y),f:()=>dWeed(q)});
-const F={tri:dTri,opa:dOpa,hal:dHal,med:dMed,hur:dHur};for(const c of cr)if(vis(c.x,c.y,c.z,m*1.5))it.push({k:K(c.y)+c.z*.1,f:()=>F[c.t](c)});it.push({k:K(p.seg[4].y)+p.z*.1,f:drawP});it.sort((a,b)=>a.k-b.k);for(const o of it)o.f();
+const F={tri:dTri,opa:dOpa,hal:dHal,med:dMed,hur:dHur};for(const c of cr)if(vis(c.x,c.y,c.z,m*1.5))it.push({k:K(c.y)+c.z*.1,f:()=>F[c.t](c)});it.sort((a,b)=>a.k-b.k);for(const o of it)o.f();
 for(const q of plank){const[e,f,sc]=P(q.x+Math.sin(T*.3+q.p)*8,q.y,q.z+Math.sin(T*.5+q.p)*3);if(e<0||e>W||f<0||f>H)continue;ctx.fillStyle='rgba(220,245,255,.45)';ctx.fillRect(e,f,1.6*sc,1.6*sc)}
 ctx.strokeStyle='rgba(200,240,255,.5)';ctx.lineWidth=U;for(const b of bubs){const[e,f,sc]=P(b.x+Math.sin(T+b.p)*5,b.y,b.z);if(e<0||e>W||f<0||f>H)continue;ctx.beginPath();ctx.arc(e,f,2.5*sc,0,TAU);ctx.stroke()}
 for(const q of parts){const[e,f,sc]=P(q.x,q.y,q.z),a=cl(q.life/q.max);if(q.k=='b'){ctx.strokeStyle='rgba(200,240,255,'+a*.7+')';ctx.beginPath();ctx.arc(e,f,q.r*sc,0,TAU);ctx.stroke()}else{ctx.fillStyle=q.k=='s'?'rgba(225,200,150,'+a*.8+')':'rgba(245,205,160,'+a+')';ctx.beginPath();ctx.arc(e,f,q.r*sc,0,TAU);ctx.fill()}}
 for(const q of rings){L(q.x,q.y,q.z,0);ctx.strokeStyle='rgba(190,240,255,'+cl(q.life/.7)*.7+')';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(0,0,q.r,0,TAU);ctx.stroke()}RS();
-caustic(.07);ctx.fillStyle='rgba(5,60,100,.14)';ctx.fillRect(0,0,W,H);const vg=ctx.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.95);vg.addColorStop(0,'rgba(0,10,25,0)');vg.addColorStop(1,'rgba(0,10,25,.6)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
+drawP();caustic(.07);ctx.fillStyle='rgba(5,60,100,.14)';ctx.fillRect(0,0,W,H);const vg=ctx.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.95);vg.addColorStop(0,'rgba(0,10,25,0)');vg.addColorStop(1,'rgba(0,10,25,.6)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
 if(p.hurt>0){ctx.fillStyle='rgba(255,40,30,'+p.hurt*.4+')';ctx.fillRect(0,0,W,H)}post()}
 // ---------- render modes
 const CH=' .:-=+*#%@';
