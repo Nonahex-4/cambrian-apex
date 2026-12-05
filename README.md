@@ -1,20 +1,46 @@
 # 🦐 CAMBRIAN APEX 2.5D
 
-Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym drapieżnikiem oceanu kambryjskiego. Pływasz, polujesz na trylobity i rośniesz. Bez bibliotek, bez zewnętrznych plików, działa też na telefonie.
+Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym drapieżnikiem oceanu kambryjskiego. Pływasz po dnie morskim, polujesz na 12 gatunków kambryjskich zwierząt, rośniesz i na końcu pokonujesz bossa. Bez bibliotek i zewnętrznych plików, działa też na telefonie.
 
 **https://nonahex-4.github.io/cambrian-apex/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
 <img width="1209" height="849" alt="image" src="https://github.com/user-attachments/assets/443b651d-a745-4879-ae12-b3f902975987" />
 
-## O co chodzi
+## Cel gry
 
-Świat to zapętlone dno morskie z osią głębokości Z (od dna do powierzchni). Płyniesz za kursorem, nurkujesz i wynurzasz się, łapiesz ofiary odnóżami i przyciągasz do pyska. Każda zjedzona ofiara przywraca energię i zwiększa masę, więc rosną też ciało i odnóża. Licznik w rogu pokazuje głębokość, masę i zjedzone gatunki (0–5).
+1. Zjedz wszystkie 13 gatunków i uzupełnij Kodeks (klawisz `C`).
+2. Urośnij do masy 3,0.
+3. Złap i zjedz Amplectobeluę – finałowego bossa.
 
-Gra jest nastawiona na luźne pływanie: trylobity, Opabinie i meduzy w zasięgu łapią się automatycznie (Hurdię i Hallucigenię łapiesz ręcznie), a energia nie spada do zera, więc nie da się przegrać.
+Każda zjedzona ofiara daje energię i masę. Z masą rośnie ciało, zasięg chwytu i prędkość. Energia nie spada do zera, więc nie da się przegrać – liczy się eksploracja i polowanie.
 
-Model Anomalocarisa składa się z 14 segmentów i 5 warstw w osi Z: spód z aparatem gębowym i odnóżami, 11 par falujących płetw, korpus, pancerz grzbietowy i warstwa górna z oczami na słupkach oraz wachlarzem ogonowym. Przy skręcie wyższe warstwy przesuwają się mocniej niż dolne. Każdy obiekt rzuca cień na dno. Przy dnie (Z < 15) płetwy wzbijają piasek, najmocniej podczas zrywu.
+## Świat
 
-Dźwięk jest generowany w Web Audio API: szum głębinowy (im głębiej, tym niższe pasmo), fala przy zrywie i chrupnięcie pancerza.
+- Zapętlone dno morskie z osią głębokości Z (od dna do powierzchni).
+- Roślinność i budowle z kambru: maty mikrobiologiczne (stromatolity), gąbki, ramienionogi i Siphusauctum.
+- Teksturowane dno, kaustyki, promienie światła, poświata (bloom) i cienie pod każdym obiektem.
+- Model Anomalocarisa: 14 segmentów, 5 warstw w osi Z, 11 par falujących płetw, oczy na słupkach. Płetwy wzbijają piasek przy dnie.
+- Dźwięk generowany w Web Audio API: szum głębi zależny od Z, fala przy zrywie, chrupnięcie pancerza.
+
+## Stworzenia
+
+| Gatunek | Gdzie | Zachowanie |
+|---|---|---|
+| **Pikaia** | Toń (Z 40–80) | Pływa w ławicach, szybka i zwinna – lekka zdobycz na start |
+| **Trylobit** | Dno | Pełza, ucieka albo zwija się w kulkę |
+| **Opabinia** | Toń (Z 30–60) | 5 oczu i trąba, ucieka szybkim zygzakiem |
+| **Hallucigenia** | Dno | Kolce na grzbiecie, atak z góry rani – łap z boku |
+| **Meduza** | Całe Z | Dryfuje w pionie, lekko parzy |
+| **Wiwaksja** | Dno | Łuski i długie kolce, wolna. Pancerz jest za twardy, dopóki nie urośniesz |
+| **Marrella** | Dno / nisko nad dnem | Chodzi w stadach, po zjedzeniu jednej reszta się rozpierzcha |
+| **Ottoia** | Dno (w norach) | Drapieżny robak, wystawia trąbę i chwyta, gdy podpłyniesz blisko |
+| **Canadaspis** | Dno | Skorupiak z dwuklapowym pancerzem, ucieka skokami |
+| **Nectocaris** | Toń (Z 20–70) | Pływa odrzutem, w ucieczce wypuszcza chmurę atramentu |
+| **Sanctacaris** | Dno | Poluje na Pikaie i Marrelle, małego gracza gryzie, przed dużym ucieka |
+| **Hurdia** | Dno | Rywal – poluje na trylobity i gryzie małego gracza. Zjesz ją od masy 1,5 |
+| **Amplectobelua** | Toń | **Boss.** Do masy 3,0 ściga i gryzie gracza, od 3,0 ucieka i można ją zjeść |
+
+Po pierwszym zjedzeniu gatunku Kodeks zapisuje jego łacińską nazwę i krótki opis.
 
 ## Tryby obrazu
 
@@ -28,32 +54,24 @@ Przełączanie w locie (przyciski w prawym górnym rogu, klawisze `1`–`5` albo
 | 4 | **Termo** | Mapa ciepła – drapieżniki i ofiary świecą |
 | 5 | **Sonar** | Zielony fosfor ze skanlinią |
 
-## Stworzenia
-
-| Gatunek | Gdzie | Zachowanie |
-|---|---|---|
-| **Trylobit** | Dno | Pełza, ucieka albo zwija się w kulkę |
-| **Opabinia** | Toń (Z 30–60) | 5 oczu i trąba, ucieka szybkim zygzakiem |
-| **Hallucigenia** | Dno | Dwa rzędy kolców na grzbiecie, atak z góry rani – łap z boku |
-| **Meduza** | Całe Z | Pulsuje, dryfuje w pionie, lekko parzy |
-| **Hurdia** | Dno | Rywal – poluje na trylobity i gryzie małego gracza. Zjesz ją dopiero po urośnięciu do masy 1,5 |
-
-## Kilka wskazówek
-
-- Z masą rośnie zasięg chwytu.
-- Hallucigenię łap tylko z boku, nie nad nią.
-- Hurdia ucieka przed Tobą, gdy masa przekroczy 1,5.
-- Pływaj nisko (Z < 15), żeby wzbijać piasek.
-
 ## Sterowanie
 
-| Akcja | Klawiatura / mysz | Ekran (mobile) |
+| Akcja | Klawiatura / mysz | Ekran dotykowy |
 |---|---|---|
 | Płynięcie | Ruch myszy | Przeciągnięcie palcem |
-| Zryw | `LPM` | Dotknięcie |
-| Chwyt odnóżami | `PPM` lub `Spacja` | Dotknięcie dwoma palcami |
+| Zryw | `LPM` | Przycisk **ZRYW** |
+| Chwyt odnóżami | `PPM` lub `Spacja` | Przycisk **CHWYT** |
 | Nurkowanie / wynurzanie | Kółko myszy lub `W` / `S` | — |
 | Tryb obrazu | `1`–`5` lub `M` | Przyciski w rogu |
+| Kodeks gatunków | `C` | Przycisk **Kodeks** |
+
+## Wskazówki
+
+- Trylobity, Pikaie, Opabinie, Marrelle i inne drobne zwierzęta w zasięgu łapią się automatycznie. Hurdię, Hallucigenię i bossa łapiesz ręcznie.
+- Hallucigenię łap z boku, nie z góry.
+- Ottoię złapiesz, gdy jest wysunięta z nory – pływaj nisko (Z < 35).
+- Wiwaksja i Sanctacaris wymagają większej masy – wróć do nich po kilku posiłkach.
+- Gdy masa przekroczy 3,0, boss zaczyna uciekać. Użyj zrywu, żeby go dogonić.
 
 ## Uruchomienie
 
