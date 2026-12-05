@@ -18,9 +18,9 @@ Mysz – płyń · LPM – zryw · PPM / Spacja – chwyt odnóżami · kółko 
 Tryby obrazu: 1 Normalny · 2 ASCII · 3 Pixel · 4 Termo · 5 Sonar (lub M) · Kodeks gatunków: C<br>Cel: zjedz 12 gatunków, urośnij do masy 3.0 i pożryj Amplectobeluę (gatunek 13/13).<br><br><b>Kliknij, aby zacząć</b></div></div></div>
 <script>
 const $=id=>document.getElementById(id),cv=$('c'),g=cv.getContext('2d'),oc=document.createElement('canvas'),og=oc.getContext('2d'),sc_=document.createElement('canvas'),sg=sc_.getContext('2d',{willReadFrequently:true});
-const WW=2600,WH=2000,TAU=Math.PI*2,R=Math.random,wr=(v,m)=>((v+m/2)%m+m)%m-m/2,cl=(v,a=0,b=1)=>v<a?a:v>b?b:v;
+const WW=matchMedia('(pointer:coarse)').matches?3600:2600,WH=matchMedia('(pointer:coarse)').matches?3000:2000,TAU=Math.PI*2,R=Math.random,wr=(v,m)=>((v+m/2)%m+m)%m-m/2,cl=(v,a=0,b=1)=>v<a?a:v>b?b:v;
 let W,H,U,dpr,ctx=g,mode=0,T=0,mx=0,my=0,state='menu',last=0,ntT=0;const keys={},cam={x:0,y:0};
-const TOUCH=matchMedia('(pointer:coarse)').matches;function resize(){dpr=TOUCH?1:Math.min(devicePixelRatio||1,1.5);W=cv.width=oc.width=innerWidth*dpr|0;H=cv.height=oc.height=innerHeight*dpr|0;U=H/720;mx=W/2;my=H/2}
+const TOUCH=matchMedia('(pointer:coarse)').matches;function resize(){dpr=TOUCH?1:Math.min(devicePixelRatio||1,1.5);W=cv.width=oc.width=innerWidth*dpr|0;H=cv.height=oc.height=innerHeight*dpr|0;U=Math.max(H/720*(TOUCH?.45:1),TOUCH?Math.max(W/WW,H/(1.24*WH)):0);mx=W/2;my=H/2}
 addEventListener('resize',resize);resize();
 const P=(x,y,z)=>{const s=1+z*.004;return[W/2+wr(x-cam.x,WW)*s*U,H/2+wr(y-cam.y,WH)*.62*s*U-z*.9*U,s*U]};
 function L(x,y,z,a){const[e,f,s]=P(x,y,z),c=Math.cos(a)*s,n=Math.sin(a)*s;ctx.setTransform(c,n*.62,-n,c*.62,e,f)}
