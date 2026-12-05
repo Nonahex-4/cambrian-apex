@@ -4,6 +4,8 @@ Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym dr
 
 **https://nonahex-4.github.io/cambrian-apex/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
+<img width="1209" height="849" alt="image" src="https://github.com/user-attachments/assets/443b651d-a745-4879-ae12-b3f902975987" />
+
 ## O co chodzi
 
 Świat to zapętlone dno morskie z osią głębokości Z (od dna do powierzchni). Płyniesz za kursorem, nurkujesz i wynurzasz się, łapiesz ofiary odnóżami i przyciągasz do pyska. Każda zjedzona ofiara przywraca energię i zwiększa masę, więc rosną też ciało i odnóża. Licznik w rogu pokazuje głębokość, masę i zjedzone gatunki (0–5).
