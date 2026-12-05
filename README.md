@@ -4,12 +4,12 @@ Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym dr
 
 **https://nonahex-4.github.io/cambrian-apex/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
-<img width="1209" height="849" alt="image" src="https://github.com/user-attachments/assets/443b651d-a745-4879-ae12-b3f902975987" />
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/c3048923-e21c-40e9-be55-16167b9d58a4" />
 
 ## Cel gry
 
 1. Zjedz 12 gatunków i uzupełniaj Kodeks (klawisz `C`).
-2. Urośnij do masy 3,0.
+2. Urośnij do mmaksymalnej masy.
 3. Złap i zjedz Amplectobeluę – finałowego bossa i 13. gatunek w Kodeksie.
 
 Każda zjedzona ofiara daje energię i masę. Z masą rośnie ciało, zasięg chwytu i prędkość. Energia nie spada do zera, więc nie da się przegrać – liczy się eksploracja i polowanie.
@@ -18,7 +18,7 @@ Każda zjedzona ofiara daje energię i masę. Z masą rośnie ciało, zasięg ch
 
 - Zapętlone dno morskie z osią głębokości Z (od dna do powierzchni).
 - Roślinność i budowle z kambru: maty mikrobiologiczne (stromatolity), gąbki, ramienionogi i Siphusauctum.
-- Teksturowane dno, kaustyki, promienie światła, poświata (bloom) i cienie pod każdym obiektem.
+- Teksturowane dno, kaustyki, promienie światła, poświata i cienie pod każdym obiektem.
 - Model Anomalocarisa: 14 segmentów, 5 warstw w osi Z, 11 par falujących płetw, oczy na słupkach. Płetwy wzbijają piasek przy dnie.
 - Dźwięk generowany w Web Audio API: szum głębi zależny od Z, fala przy zrywie, chrupnięcie pancerza.
 
