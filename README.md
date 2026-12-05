@@ -1,6 +1,6 @@
 # 🦐 CAMBRIAN APEX 2.5D
 
-Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym drapieżnikiem oceanu kambryjskiego. Pływasz po dnie morskim, polujesz na 12 gatunków kambryjskich zwierząt, rośniesz i na końcu pokonujesz bossa. Bez bibliotek i zewnętrznych plików, działa też na telefonie.
+Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym drapieżnikiem oceanu kambryjskiego. Pływasz po dnie morskim, polujesz na kambryjskie zwierzęta (13 gatunków, w tym boss), rośniesz i na końcu pokonujesz bossa. Bez bibliotek i zewnętrznych plików, działa też na telefonie.
 
 **https://nonahex-4.github.io/cambrian-apex/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
@@ -8,9 +8,9 @@ Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym dr
 
 ## Cel gry
 
-1. Zjedz wszystkie 13 gatunków i uzupełnij Kodeks (klawisz `C`).
+1. Zjedz 12 gatunków i uzupełniaj Kodeks (klawisz `C`).
 2. Urośnij do masy 3,0.
-3. Złap i zjedz Amplectobeluę – finałowego bossa.
+3. Złap i zjedz Amplectobeluę – finałowego bossa i 13. gatunek w Kodeksie.
 
 Każda zjedzona ofiara daje energię i masę. Z masą rośnie ciało, zasięg chwytu i prędkość. Energia nie spada do zera, więc nie da się przegrać – liczy się eksploracja i polowanie.
 
