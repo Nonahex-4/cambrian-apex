@@ -4,7 +4,7 @@ Gra 2,5D w jednym pliku HTML5 Canvas. Jesteś Anomalocarisem – największym dr
 
 **https://nonahex-4.github.io/cambrian-apex/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
-<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/c3048923-e21c-40e9-be55-16167b9d58a4" />
+<img width="1472" height="810" alt="image" src="https://github.com/user-attachments/assets/f4636844-a110-4f62-96c4-4787f5e43cc6" />
 
 ## Cel gry
 
