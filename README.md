@@ -109,10 +109,6 @@ Wszystkie liczby rozgrywki (obrażenia, koszty, progi masy, liczebność i pance
 
 Pobierz `index.html` i otwórz w dowolnej przeglądarce.
 
-## Historia zmian
-
-- 2026-12-07: optymalizacja wersji mobilnej, energia i omdlenia, walka z bossem w 3 fazach, ręczny chwyt, znacznik ofiary, zapis postępu, muzyka, tryby obrazu na WebGL.
-
 ## Licencja
 
 MIT. Szczegóły w pliku `LICENSE`.
